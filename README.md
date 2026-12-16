@@ -11,8 +11,14 @@
 
 **Machine Learning and software engineering student · Open to AI/ML and software internships**
 
-<a href="https://www.linkedin.com/in/ubaid-idrees-b82a322bb"><img src="https://img.shields.io/badge/LinkedIn-0c1016?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/ubaididrees"><img src="https://img.shields.io/badge/LinkedIn-0c1016?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
 <img src="https://img.shields.io/badge/Open%20to-Internships-0c1016?style=for-the-badge&labelColor=0c1016&color=FB7185" alt="Open to internships"/>
+
+I build AI tools for real Pakistani problems: Karachi commute planning, citation-first Islamic Q&A, and scam message checking.
+
+**Try live:** [RaahIQ](https://raahiq.pages.dev/) · [Portfolio](https://ubaidrees-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ubaididrees)
+
+Open to remote paid AI/ML internships. Email: mubaid4341@gmail.com
 
 </div>
 
@@ -22,7 +28,7 @@
 
 | | |
 |---|---|
-| **Studying** | BS Artificial Intelligence (4th semester), Dawood University of Engineering & Technology, Karachi |
+| **Studying** | BS Artificial Intelligence (5th semester), Dawood University of Engineering & Technology, Karachi |
 | **Focus** | Machine learning pipelines, built on solid software fundamentals |
 | **Looking for** | Internships in AI/ML and software development |
 | **Competed in** | LangChain Mysteries, PROCOM'26 |
@@ -90,6 +96,6 @@ I would rather understand why something works than only know which function to c
 
 Open to **AI/ML and software internships**, collaborations, and projects where I can learn by building.
 
-**[Message me on LinkedIn →](https://www.linkedin.com/in/ubaid-idrees-b82a322bb)**
+**[Message me on LinkedIn →](https://www.linkedin.com/in/ubaididrees)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0c1016" width="100%" alt=""/>
