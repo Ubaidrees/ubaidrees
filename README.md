@@ -85,17 +85,15 @@ I would rather understand why something works than only know which function to c
 
 ---
 
-## Also
-
-- Participant, **3rd International Conference on Interdisciplinary Value of AI**, Dawood University
-- Certified in **Microsoft Copilot Chat** (March 2026)
-
----
-
 ## Let's connect
 
-Open to **AI/ML and software internships**, collaborations, and projects where I can learn by building.
+Open to **remote AI/ML internships** and collaborations on practical AI products, especially LLM, RAG and agent workflows built for real users.
 
-**[Message me on LinkedIn →](https://www.linkedin.com/in/ubaididrees)**
+| | |
+|---|---|
+| **Portfolio** | [ubaidrees-portfolio.netlify.app](https://ubaidrees-portfolio.netlify.app/) |
+| **LinkedIn** | [linkedin.com/in/ubaididrees](https://www.linkedin.com/in/ubaididrees) |
+| **RaahIQ, live** | [raahiq.pages.dev](https://raahiq.pages.dev/) |
+| **Agensi creator page** | [agensi.io/creators/ubaid-idrees](https://agensi.io/creators/ubaid-idrees) |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0c1016" width="100%" alt=""/>
