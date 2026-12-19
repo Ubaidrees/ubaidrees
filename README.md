@@ -18,6 +18,8 @@ I build AI tools for real Pakistani problems: Karachi commute planning, citation
 
 **Try live:** [RaahIQ](https://raahiq.pages.dev/) · [Portfolio](https://ubaidrees-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ubaididrees)
 
+**Free AI agent skills on [Agensi](https://www.agensi.io/creators/ubaid-idrees):** Project Viva Coach, Pakistan Internship Reality Check, Roman Urdu Client Reply Kit and more
+
 Open to remote paid AI/ML internships. Email: mubaid4341@gmail.com
 
 </div>
@@ -94,6 +96,6 @@ Open to **remote AI/ML internships** and collaborations on practical AI products
 | **Portfolio** | [ubaidrees-portfolio.netlify.app](https://ubaidrees-portfolio.netlify.app/) |
 | **LinkedIn** | [linkedin.com/in/ubaididrees](https://www.linkedin.com/in/ubaididrees) |
 | **RaahIQ, live** | [raahiq.pages.dev](https://raahiq.pages.dev/) |
-| **Agensi creator page** | [agensi.io/creators/ubaid-idrees](https://agensi.io/creators/ubaid-idrees) |
+| **Agensi creator page** | [agensi.io/creators/ubaid-idrees](https://www.agensi.io/creators/ubaid-idrees) |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0c1016" width="100%" alt=""/>
